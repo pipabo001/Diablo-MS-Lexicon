@@ -390,3 +390,47 @@ add("混沌裂隙", py="hundunliexi")
 add("丧钟密室", py="sangzhongmishi")
 add("术士", py="shushi")
 add("灵魂碎片", py="linghunsuipian")
+
+# ===== D4 S16 泰瑞尔之谋（国服官网 2026-11-25 官宣稳定专名） =====
+# 来源：https://d4.blizzard.cn/news/24316979/index.html
+#       https://d4.blizzard.cn/news/24316980/index.html
+# 现网至 12-02 01:30（Asia/Shanghai）前仍为 S15；以下为已官宣、聊天/攻略会打的稳定译名。不收录过短通用头衔。
+add("泰瑞尔之谋", "泰瑞尔之谋赛季",
+    "乌洛萨", "乌洛萨死亡教派", "乌洛萨教派", "乌洛萨教徒", "死亡教派",
+    "碎裂夺魂者", "双夺魂者",
+    "战争计划战术", "泰瑞尔的恩惠", "智慧印记",
+    "赫拉迪姆物品", "赫拉迪姆词缀", "赫拉迪姆塑形", "赫拉迪姆品质", "赫拉迪姆封印",
+    "如获至宝", "神秘商人", "淘金热潮", "化废为宝",
+    "先祖原型宝匣", "先祖宝匣", "先祖物品", "强效回火", "被诅咒的机器",
+    "怀特的幸运硬币", "魔神议会", "魔神尖刺", "魔神的秘宝", "哞菲斯托",
+    "梦魇纪事", "梦魇地下城", "清醒梦魇地下城", "大型地狱狂潮", "升级地下城",
+    "扎宾泽特", "钻石之心封印", "畸变余烬", "纳罕涂",
+    "恢复卷轴", "珍品商", "遗忘之魂",
+    "死神苏醒", "死神苏醒赛季",
+    "神话暗金旅程宝匣", "藏骨匣", "战令藏骨匣",
+    "泰瑞尔之谋秘瓮", "回收之瓮", "先祖密语之瓮", "雕文之瓮",
+    "奶牛岛", "毁灭印戒", "地狱火炬神符", "经典暗金", "迪卡德·凯恩的藏书",
+    "赛斯切隆怒火", "赛斯切隆", "来信啦！", "邮差小踏")
+add("泰瑞尔之谋", py="tairuierzhimou")
+add("泰瑞尔之谋赛季", py="tairuierzhimousaiji")
+add("乌洛萨", py="wuluosa")
+add("乌洛萨死亡教派", py="wuluosasiwangjiaopai")
+add("碎裂夺魂者", py="suilieduohunzhe")
+add("双夺魂者", py="shuangduohunzhe")
+add("战争计划战术", py="zhanzhengjihuazhanshu")
+add("泰瑞尔的恩惠", py="tairuierdeenhui")
+add("智慧印记", py="zhihuinyinji")
+add("赫拉迪姆物品", py="heladimuwupin")
+add("赫拉迪姆词缀", py="heladimucizhui")
+add("赫拉迪姆塑形", py="heladimusuxing")
+add("扎宾泽特", py="zhabinzete")
+add("哞菲斯托", py="moufeisituo")
+add("梦魇纪事", py="mengyanjishi")
+add("梦魇地下城", py="mengyandixiacheng")
+add("畸变余烬", py="jibianyujin")
+add("纳罕涂", py="nahantu")
+add("魔神议会", py="moshenyihui")
+add("藏骨匣", py="cangguxia")
+add("战令藏骨匣", py="zhanlingcangguxia")
+add("钻石之心封印", py="zuanshizhixinfengyin")
+add("死神苏醒", py="sishensuxing")
