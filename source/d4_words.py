@@ -434,3 +434,28 @@ add("藏骨匣", py="cangguxia")
 add("战令藏骨匣", py="zhanlingcangguxia")
 add("钻石之心封印", py="zuanshizhixinfengyin")
 add("死神苏醒", py="sishensuxing")
+
+
+# ===== D4 S16 开服细词（3.3.0 国服补丁说明套装/活动专名） =====
+# 来源：https://d4.blizzard.cn/news/24316980/index.html （2026-11-25 稿；2026-12-02 01:30 Asia/Shanghai 开服后现网已是 S16 / 3.3.0）
+# 补聊天/配装会打的套装与活动专名。D2R 无新赛季/补丁增量。
+add("地狱狂潮风暴召唤者", "风暴召唤者", "传送门入侵",
+    "亚瑞特武具", "布尔凯索骄傲", "狂战士炼狱",
+    "远古崇山之歌", "赤狼皓月", "纳菲恩图鉴", "纳菲恩", "狼穴之母",
+    "血脉绑缚者的箴言", "卡珊的无畏信念", "虚影幻锋之道", "虚影幻锋",
+    "秘传炼金", "亚巴顿之肉", "哈拉什之影",
+    "梅瑟大师", "赫拉迪姆密室", "赫拉迪姆罗盘", "腐化根藤")
+add("地狱狂潮风暴召唤者", py="diyukuangchaofengbaozhaohuanzhe")
+add("风暴召唤者", py="fengbaozhaohuanzhe")
+add("传送门入侵", py="chuansongmenruqin")
+add("亚瑞特武具", py="yaruitewuju")
+add("布尔凯索骄傲", py="buerkaisuojiaoao")
+add("狂战士炼狱", py="kuangzhanshilianyu")
+add("远古崇山之歌", py="yuanguchongshanzhige")
+add("赤狼皓月", py="chilanghaoyue")
+add("纳菲恩图鉴", py="nafeientujian")
+add("血脉绑缚者的箴言", py="xuemaibangfuzhedezhenyan")
+add("卡珊的无畏信念", py="kashandewuweixinnian")
+add("虚影幻锋之道", py="xuyinghuanfengzhidao")
+add("赫拉迪姆密室", py="heladimumishi")
+add("赫拉迪姆罗盘", py="heladimuluopan")

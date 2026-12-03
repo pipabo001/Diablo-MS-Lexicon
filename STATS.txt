@@ -1,11 +1,11 @@
-d4_entries=1546
-d4_phrases=1491
+d4_entries=1568
+d4_phrases=1513
 d2r_raw_entries=1008
 d2r_entries=1008
 d2r_phrases=922
 d2r_overlap_phrases_with_d4=76
 d2r_overlap_entries_dropped=88
 d2r_entries_added_to_merge=920
-merged_entries=2466
-merged_phrases=2337
-unique_pinyin=2424
+merged_entries=2488
+merged_phrases=2359
+unique_pinyin=2446
