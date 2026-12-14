@@ -360,3 +360,9 @@ add("霍拉松的辉煌", py="holason")
 add("惧牙", py="juya")
 
 print(f"d2r raw entries: {len(D2R)}")
+
+# ===== 补强：D2R 节庆活动「恐惧二十二夜」（2026 国服官宣，2026-12-11）=====
+# 来源：https://d2.blizzard.cn/news/24317685/index.html（标题「恐惧二十二夜」，正文「恐怖二十二夜」）
+#        国际：https://news.blizzard.com/en-us/article/24317685/ 22 Nights of Terror
+# 活动时间：北京时间 2026-12-16 03:00 至 2027-01-07 03:00。标题与正文两种官方写法并存，均收录。
+add("恐惧二十二夜", "恐怖二十二夜")

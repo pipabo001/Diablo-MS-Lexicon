@@ -1006,3 +1006,5 @@ huogenhui	1	祸根之灰
 manade	1	马纳德的治疗
 tianshizhuangshu	1	天使的装束
 holason	1	霍拉松的辉煌
+kongjuershierye	1	恐惧二十二夜
+kongbuershierye	1	恐怖二十二夜
